@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * HOUSE OF MERA — Minimal Golden & Alabaster White Design Tokens (Zero Gradients)
+ */
+:root {
+  --background: 0 0% 100%;
+  --foreground: 240 6% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 6% 10%;
+  --primary: 39 48% 54%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 40 20% 97%;
+  --secondary-foreground: 240 6% 10%;
+  --muted: 40 16% 95%;
+  --muted-foreground: 240 4% 46%;
+  --accent: 39 48% 54%;
+  --accent-foreground: 240 6% 10%;
+  --border: 40 18% 90%;
+  --input: 40 18% 90%;
+  --ring: 39 48% 54%;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-mera-obsidian antialiased selection:bg-mera-gold/20 selection:text-mera-obsidian;
+  }
+}
+
+/* Minimal Solid Champagne Gold CTA (Flat, Clean, No Gradient) */
+.luxury-gold-btn {
+  background-color: #C59B43;
+  color: #FFFFFF;
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.luxury-gold-btn:hover {
+  background-color: #B38A35;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -6px rgba(197, 155, 67, 0.38);
+}
+
+/* Thermal 4x6 Print Styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .thermal-print-area {
+    width: 4in;
+    padding: 0.2in;
+    margin: 0 auto;
+    color: #000000;
+    background: #ffffff;
+  }
+}
